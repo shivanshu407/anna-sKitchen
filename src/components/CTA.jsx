@@ -1,9 +1,9 @@
 import { FaFacebookF, FaLinkedinIn, FaInstagram, FaYoutube, FaArrowRight } from 'react-icons/fa';
 
 const socials = [
-    { icon: FaFacebookF, name: 'Follow On Facebook', href: '#' },
+    { icon: FaFacebookF, name: 'Follow On Facebook', href: 'https://www.facebook.com/profile.php?id=61591341400869' },
     // { icon: FaLinkedinIn, name: 'Join On Linkedin', href: '#' },
-    { icon: FaInstagram, name: 'Follow On Instagram', href: 'https://www.instagram.com/annas_kitchen_equipments' },
+    { icon: FaInstagram, name: 'Follow On Instagram', href: 'https://www.instagram.com/aksales_equipment/' },
     // { icon: FaYoutube, name: 'Follow On Youtube', href: '#' },
 ];
 
@@ -51,7 +51,7 @@ const CTA = () => {
                     </h2>
                     <div className="flex items-center justify-center my-2 md:my-4">
                         <a
-                            href="tel:+919106780688"
+                            href="tel:+919974474748"
                             className="inline-flex flex-col items-center justify-center w-24 h-24 md:w-32 md:h-32 rounded-full bg-accent text-secondary font-bold text-sm md:text-base hover:scale-110 hover:shadow-2xl hover:shadow-accent/30 transition-all duration-300 z-10"
                         >
                             <FaArrowRight className="text-lg md:text-xl -rotate-45 mb-1" />

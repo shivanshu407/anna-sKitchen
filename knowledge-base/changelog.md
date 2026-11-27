@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-27 — New phone, address and social links; black theme; hero autoplay; equipment section order
+**What**: Primary phone is now +91 99744 74748 (2nd and 3rd numbers removed); address is Textile Park, D-04, Icchapore, Surat 394510 (map link/embed updated); Instagram `aksales_equipment` and a Facebook page link added; theme dark teal changed to black; home hero now auto-advances; "Equipment Range" section moved above "Projects" on the home page.
+**Why**: Owner request (new business details; "Banner Auto Slider" was not rotating; teal background to black).
+**Impact**: WhatsApp links, tel links, LocalBusiness schema (telephone, address, sameAs) and the Contact meta description change. `--color-secondary/dark/dark-light` in `src/index.css` are now near-black, so every dark panel follows. Pale green tints in `CTA.jsx` and the WhatsApp green buttons were left as they are.
+**Files Changed**: src/index.css, src/pages/Home.jsx, src/pages/ContactPage.jsx, src/pages/CollectionPage.jsx, src/components/{Hero,Footer,TopBar,CTA}.jsx, src/lib/{whatsapp,seo,seo.test}.js, server/blog-input.test.js; knowledge-base README, forms, architecture, known-issues, active-context.
+**Tests**: Existing tests updated for the new number/address/handle. `npm test`: both builds pass, 455/455 across 29 files. No automated test for autoplay or section order (no DOM test library). Black theme, banner slide and autoplay checked in a local browser; section order and mobile layout not checked.
+**Commit**: not committed.
+
+- Hero timer is a `setTimeout` restarted on each slide change, 5s, paused while the pointer is over the banner.
+- Added a 4th hero slide, "Authorized Distributor of South Gujarat" (Western + Hoshizaki), requested by the client via WhatsApp. Artwork `public/images/western-banner.webp` was cropped from page 1 of the owner's brochure PDF. Shown beside the text at ≥1280px only; narrower screens show the text-only slide. The client's tag line is still to come.
+- Verified in a local browser (dev server, no database): slide renders on black, autoplay advanced 0→1 after 5s.
+
 ## 2026-10-27 — Catalogue editing with SEO fields, slug URLs and built-in blog import
 **What**: Products and categories can now be edited in the admin with SEO fields; every product moved to a clean slug URL with automatic 301s; the four built-in blog posts can be imported into MongoDB so they become editable.
 **Why**: The owner asked for custom slugs and SEO fields when adding products, an edit option for existing products, and editing of previously uploaded blogs. Production had 0 blogs in MongoDB (public posts are bundled code) and every product page shared one templated paragraph.

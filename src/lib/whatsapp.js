@@ -1,6 +1,6 @@
 // The business WhatsApp number, in international format with no "+" or spaces —
 // this is the shape wa.me requires.
-export const WHATSAPP_NUMBER = '919106780688';
+export const WHATSAPP_NUMBER = '919974474748';
 
 // A <select> that has not been touched still reports its placeholder option, so
 // those values must be treated as "not filled in".

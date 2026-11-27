@@ -1,5 +1,5 @@
 import Image from './Image';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const slides = [
@@ -21,6 +21,13 @@ const slides = [
         description: 'Oyo, Ircrt, La Pinoz, Amul, Haldiram, Subway — trusted by India\'s premier hospitality brands.',
         gradient: 'from-secondary/90 via-secondary/70 to-transparent',
     },
+    {
+        title: 'Authorized Distributor of South Gujarat',
+        subtitle: 'Western • Hoshizaki',
+        description: 'India\'s largest commercial refrigeration equipment manufacturer — available through AK Sales.',
+        gradient: 'from-black/40 via-transparent to-transparent',
+        banner: '/images/western-banner.webp',
+    },
 ];
 
 const categories = [
@@ -33,9 +40,23 @@ const categories = [
 
 const Hero = () => {
     const [currentSlide, setCurrentSlide] = useState(0);
+    const [paused, setPaused] = useState(false);
+
+    // Auto-advance every 5s; restarts whenever the slide changes (also after a manual click)
+    // and holds while the pointer is over the banner.
+    useEffect(() => {
+        if (paused) return undefined;
+        const timer = setTimeout(() => setCurrentSlide((i) => (i + 1) % slides.length), 5000);
+        return () => clearTimeout(timer);
+    }, [currentSlide, paused]);
 
     return (
-        <section id="home" className="relative h-[90vh] min-h-[600px] overflow-hidden">
+        <section
+            id="home"
+            className="relative h-[90vh] min-h-[600px] overflow-hidden"
+            onMouseEnter={() => setPaused(true)}
+            onMouseLeave={() => setPaused(false)}
+        >
             {/* Background slides */}
             {slides.map((slide, index) => (
                 <div
@@ -43,7 +64,20 @@ const Hero = () => {
                     className={`absolute inset-0 transition-opacity duration-1000 ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}
                 >
                     <div className={`absolute inset-0 bg-gradient-to-r ${slide.gradient} z-10`} />
-                    {index === 0 ? <Image
+                    {slide.banner ? (
+                        <div className="absolute inset-0 bg-secondary bg-[radial-gradient(circle_at_78%_50%,rgba(212,175,55,0.22),transparent_60%)]">
+                            <Image
+                                src={slide.banner}
+                                alt="Authorized distributor of South Gujarat for Western and Hoshizaki commercial refrigeration"
+                                width="1104"
+                                height="1244"
+                                sizes="(min-width:1280px) 480px, 0px"
+                                decoding="async"
+                                loading="lazy"
+                                className="hidden xl:block absolute z-20 right-[max(1rem,calc((100vw-80rem)/2+1rem))] top-1/2 -translate-y-1/2 h-[68%] w-auto rounded-xl shadow-2xl shadow-black/60 ring-1 ring-accent/40"
+                            />
+                        </div>
+                    ) : index === 0 ? <Image
                         src="/images/ab.webp"
                         alt="Commercial kitchen equipment by AK Sales in Surat"
                         width="1920"

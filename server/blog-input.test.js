@@ -50,7 +50,7 @@ describe('sanitizeBody: links', () => {
         ['https://example.com/a', 'https://example.com/a'],
         ['http://example.com/', 'http://example.com/'],
         ['mailto:sales@example.com', 'mailto:sales@example.com'],
-        ['tel:+919106780688', 'tel:+919106780688'],
+        ['tel:+919974474748', 'tel:+919974474748'],
         ['/collections', '/collections'],
         ['#sizing', '#sizing'],
     ])('keeps the link %j', (href, expected) => {

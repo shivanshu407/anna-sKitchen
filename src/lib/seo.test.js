@@ -40,10 +40,10 @@ describe('public route metadata', () => {
     it('provides only verified business details without ratings or business hours', () => {
         const business = schemaOf(getPageInfo('/', data), 'LocalBusiness');
         expect(business.name).toBe('AK Sales');
-        expect(business.telephone).toBe('+919106780688');
+        expect(business.telephone).toBe('+919974474748');
         expect(business.email).toBe('annaskitchenequipment@gmail.com');
-        expect(business.address).toEqual({ '@type': 'PostalAddress', streetAddress: 'Near Nayara Petrol Pump, Bhatha', addressLocality: 'Surat', addressRegion: 'Gujarat', postalCode: '394510', addressCountry: 'IN' });
-        expect(business.sameAs).toContain('https://www.instagram.com/annas_kitchen_equipments/');
+        expect(business.address).toEqual({ '@type': 'PostalAddress', streetAddress: 'Textile Park, D-04, Icchapore, Surat', addressLocality: 'Surat', addressRegion: 'Gujarat', postalCode: '394510', addressCountry: 'IN' });
+        expect(business.sameAs).toContain('https://www.instagram.com/aksales_equipment/');
         expect(business).not.toHaveProperty('aggregateRating');
         expect(business).not.toHaveProperty('openingHours');
     });

@@ -51,17 +51,9 @@ const Footer = () => {
                             AK Sales — a leading Commercial Kitchen Equipment Manufacturer Company in Surat with Commercial Kitchen Planning & Setup for hotel, restaurant, cafe, food court etc.
                         </p>
                         <div className="space-y-3">
-                            <a href="tel:+919106780688" className="flex items-center gap-3 text-white/60 text-sm hover:text-accent transition-colors">
+                            <a href="tel:+919974474748" className="flex items-center gap-3 text-white/60 text-sm hover:text-accent transition-colors">
                                 <FaPhone className="text-accent text-xs" />
-                                +91-91067 80688
-                            </a>
-                            <a href="tel:+919510770343" className="flex items-center gap-3 text-white/60 text-sm hover:text-accent transition-colors">
-                                <FaPhone className="text-accent text-xs" />
-                                +91-95107 70343
-                            </a>
-                            <a href="tel:+919429768135" className="flex items-center gap-3 text-white/60 text-sm hover:text-accent transition-colors">
-                                <FaPhone className="text-accent text-xs" />
-                                +91-94297 68135
+                                +91-99744 74748
                             </a>
                             <a href="mailto:annaskitchenequipment@gmail.com" className="flex items-center gap-3 text-white/60 text-sm hover:text-accent transition-colors">
                                 <FaEnvelope className="text-accent text-xs" />
@@ -69,7 +61,7 @@ const Footer = () => {
                             </a>
                             <div className="flex items-start gap-3 text-white/60 text-sm">
                                 <FaMapMarkerAlt className="text-accent text-xs mt-1 flex-shrink-0" />
-                                <span>Near Nayara Petrol Pump, Bhatha, Surat, Gujarat 394510</span>
+                                <a href="https://maps.app.goo.gl/33CER1YgJwEQFLri7" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">Textile Park, D-04, Icchapore, Surat, Gujarat 394510</a>
                             </div>
                         </div>
                     </div>
@@ -122,9 +114,9 @@ const Footer = () => {
                                 <a
                                     key={i}
                                     aria-label={i === 1 ? 'AK Sales on Instagram' : 'Facebook'}
-                                    href={i === 1 ? 'https://www.instagram.com/annas_kitchen_equipments' : '#'}
-                                    target={i === 1 ? '_blank' : undefined}
-                                    rel={i === 1 ? 'noopener noreferrer' : undefined}
+                                    href={i === 1 ? 'https://www.instagram.com/aksales_equipment/' : 'https://www.facebook.com/profile.php?id=61591341400869'}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
                                     className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent hover:text-secondary hover:scale-110 transition-all duration-300"
                                 >
                                     <Icon className="text-sm" />

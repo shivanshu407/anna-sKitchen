@@ -19,10 +19,10 @@
 @theme {
   --color-primary: #C5A04E;
   --color-primary-dark: #A8863A;
-  --color-secondary: #2C4E54;
+  --color-secondary: #0B0B0B;
   --color-accent: #D4AF37;
-  --color-dark: #27393B;
-  --color-dark-light: #4B6B70;
+  --color-dark: #000000;
+  --color-dark-light: #2B2B2B;
   --color-gray-light: #f8f9fa;
   --color-gray-medium: #6c757d;
   --color-gold-light: #F4F5F4;

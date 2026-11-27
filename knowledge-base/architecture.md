@@ -37,7 +37,7 @@ stored. The business trades as **AK Sales** (Surat).
    src/data/productsData.js instead. Same shape, no network.
 
    Enquiries never reach this server: the contact and quote forms open
-   wa.me/919106780688 with the details pre-filled (see forms.md).
+   wa.me/919974474748 with the details pre-filled (see forms.md).
 ```
 
 ## Layers & Responsibilities

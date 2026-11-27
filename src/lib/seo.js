@@ -41,7 +41,7 @@ const staticPages = {
     '/about': ['About AK Sales | Kitchen Equipment Manufacturer in Surat', 'Meet AK Sales, a commercial kitchen equipment manufacturer in Surat, Gujarat. Learn about our manufacturing expertise and approach to professional kitchens.', 'About'],
     '/services': ['Commercial Kitchen Design & Installation in Surat | AK Sales', 'Explore AK Sales services in Surat: commercial kitchen planning, equipment manufacturing, installation and support for restaurants, hotels and food businesses.', 'Services'],
     '/projects': ['Commercial Kitchen Projects in Surat | AK Sales', 'Explore commercial kitchen projects by AK Sales in Surat, including equipment and kitchen solutions for hotels, restaurants and hospitality businesses.', 'Projects'],
-    '/contact': ['Contact AK Sales in Surat | Kitchen Equipment Enquiries', 'Contact AK Sales in Bhatha, Surat for commercial kitchen equipment and project enquiries. Call +91 91067 80688 or request a customised kitchen solution.', 'Contact'],
+    '/contact': ['Contact AK Sales in Surat | Kitchen Equipment Enquiries', 'Contact AK Sales in Icchapore, Surat for commercial kitchen equipment and project enquiries. Call +91 99744 74748 or request a customised kitchen solution.', 'Contact'],
     '/collections': ['Commercial Kitchen Equipment Catalogue | AK Sales Surat', 'Browse the AK Sales catalogue in Surat: refrigeration, cooking ranges, bakery equipment, work tables, food counters and equipment for commercial kitchens.', 'Collections'],
     '/blogs': ['Commercial Kitchen Equipment Guides | AK Sales Surat', 'Read AK Sales guides to commercial kitchen equipment, cooking essentials, dishwashers and kitchen planning for restaurants and hospitality businesses in Surat.', 'Blogs'],
 };
@@ -52,9 +52,9 @@ function businessSchemas() {
             '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': BUSINESS_ID,
             name: 'AK Sales', url: `${SITE_URL}/`, image: DEFAULT_IMAGE,
             description: 'Commercial kitchen equipment manufacturer in Surat, Gujarat.',
-            telephone: '+919106780688', email: 'annaskitchenequipment@gmail.com',
-            address: { '@type': 'PostalAddress', streetAddress: 'Near Nayara Petrol Pump, Bhatha', addressLocality: 'Surat', addressRegion: 'Gujarat', postalCode: '394510', addressCountry: 'IN' },
-            sameAs: ['https://www.instagram.com/annas_kitchen_equipments/'],
+            telephone: '+919974474748', email: 'annaskitchenequipment@gmail.com',
+            address: { '@type': 'PostalAddress', streetAddress: 'Textile Park, D-04, Icchapore, Surat', addressLocality: 'Surat', addressRegion: 'Gujarat', postalCode: '394510', addressCountry: 'IN' },
+            sameAs: ['https://www.instagram.com/aksales_equipment/'],
         },
         { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: 'AK Sales', url: `${SITE_URL}/`, publisher: { '@id': BUSINESS_ID }, inLanguage: 'en-IN' },
     ];

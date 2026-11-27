@@ -116,8 +116,8 @@ const ContactPage = () => {
                                     <FaPhone className="text-primary text-lg" />
                                 </div>
                                 <h3 className="font-bold text-secondary font-heading text-sm mb-2">Phone Number</h3>
-                                <a href="tel:+919106780688" className="text-gray-medium text-sm hover:text-primary transition-colors block">
-                                    +91 91067 80688
+                                <a href="tel:+919974474748" className="text-gray-medium text-sm hover:text-primary transition-colors block">
+                                    +91 99744 74748
                                 </a>
                             </div>
 
@@ -140,13 +140,13 @@ const ContactPage = () => {
                             </div>
                             <h3 className="font-bold text-secondary font-heading text-sm mb-2">Address</h3>
                             <p className="text-gray-medium text-sm leading-relaxed">
-                                Near Nayara Petrol Pump, Bhatha, Surat, Gujarat 394510
+                                Textile Park, D-04, Icchapore, Surat, Gujarat 394510
                             </p>
                         </div>
 
                         {/* WhatsApp Button */}
                         <a
-                            href="https://wa.me/919106780688"
+                            href="https://wa.me/919974474748"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-3 bg-green-500 text-white px-6 py-3 rounded-full font-semibold text-sm hover:bg-green-600 hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300"
@@ -242,7 +242,7 @@ const ContactPage = () => {
             <div className="w-full h-[350px] bg-gray-200">
                 <iframe
                     title="AK Sales Location"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.0!2d72.8!3d21.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBhatha%2C%20Surat%2C%20Gujarat%20394510!5e0!3m2!1sen!2sin!4v1"
+                    src="https://www.google.com/maps?q=A+K+Sales+(Anna's+Kitchen+Equipments),+Textile+Park,+D-04,+Icchapore,+Surat,+Gujarat+394510&output=embed"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}

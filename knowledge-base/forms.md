@@ -20,7 +20,7 @@ extracting them, so the refactor changed no rendering.
 
 ## Conventions and rules
 - **The number lives in `src/lib/whatsapp.js`** as `WHATSAPP_NUMBER`, in international
-  format with no `+` or spaces (`919106780688`) — the shape `wa.me` requires. Change it
+  format with no `+` or spaces (`919974474748`) — the shape `wa.me` requires. Change it
   there. Note the older plain `wa.me` anchor links elsewhere still hardcode it; if the
   number ever changes, grep for `wa.me` too.
 - **Name and contact number are required**; everything else is optional. Those two are the

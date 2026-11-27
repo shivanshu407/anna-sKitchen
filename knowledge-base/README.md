@@ -46,8 +46,8 @@ knowledge-base/        This documentation
 ## Critical Rules
 - **The business is "AK Sales", in Surat.** Never "Anna Kitchen" and never Lucknow.
   `src/branding.test.js` fails the build if either returns. The only permitted traces are
-  the email `annaskitchenequipment@gmail.com` and Instagram `annas_kitchen_equipments`,
-  kept until replacements exist.
+  the email `annaskitchenequipment@gmail.com`, kept until a replacement exists. (Instagram
+  is now `aksales_equipment`; phone is 99744 74748; address is Textile Park, D-04, Icchapore, Surat 394510.)
 - **`server.js` is the entry point, not `server/index.js`.** `server/index.js` deliberately
   does not call `listen()`; only `server.js` does. Adding a second `listen()` will cause
   `EADDRINUSE` on Hostinger.

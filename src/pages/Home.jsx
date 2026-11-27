@@ -21,9 +21,9 @@ const Home = () => {
             <Hero />
             <ClientSlider />
             <About />
+            <EquipmentRange />
             <Projects />
             <Stats />
-            <EquipmentRange />
             <PartnerSlider />
             <CompanyStory />
             {/* <Features /> */}

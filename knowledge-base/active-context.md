@@ -3,6 +3,11 @@
 **Last Agent Session**: Built the SEO/AEO-ready blog editor (commit 83bea2e, merged to main and pushed to github.com/shivanshu407/anna-sKitchen, not deployed). Then added catalogue editing: product/category editors with SEO fields, slug URLs for all products with 301s, and the built-in blog import (see catalogue.md); committed on main and pushed, not deployed.
 **Test Suite Status**: `npm test` 455/455 across 29 files, both builds pass (one ISSUE-013 setup flake, re-runs green). Lint 0 errors, 1 pre-existing warning. Browser-verified locally without a database; Cloudinary, Atlas writes and blog import not verified.
 
+## Open question (2026-11-27)
+- [ ] Western banner slide added (from the brochure artwork); client tag line still to come, and the client may send final artwork to replace `public/images/western-banner.webp`.
+- [ ] Client to send: Our Client logos, Business Partner logos, Equipment categories & images, and the keyword list (screenshots, placement undecided).
+- [ ] 2026-11-27 changes (contact details, black theme, hero autoplay + banner slide, section order) are uncommitted and not deployed; mobile layout and section order not checked in a browser.
+
 ## In Progress (blog editor, 2026-10-27)
 - [ ] Deploy main from github.com/shivanshu407/anna-sKitchen (check which repo hPanel is connected to).
 - [ ] After deploy: Manage Blogs → "Import built-in posts" once; edit one product to confirm Cloudinary upload and Atlas save; spot-check an old product URL returns 301 to its slug URL; resubmit the sitemap in Search Console.

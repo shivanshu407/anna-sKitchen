@@ -181,8 +181,8 @@ serve the old PDF to returning visitors for up to 30 days (`public/` cache TTL).
 **Status**: Accepted Risk
 **Severity**: Low
 **Discovered**: 2026-09-29
-**Symptom**: `annaskitchenequipment@gmail.com` (6 places) and Instagram
-`annas_kitchen_equipments` (3 places) still show "anna".
+**Symptom**: `annaskitchenequipment@gmail.com` (6 places) still shows "anna". (Instagram was replaced
+by `aksales_equipment` on 2026-11-27.)
 **Root Cause**: Owner's decision — no AK Sales email or Instagram exists yet, and customer
 messages must keep arriving.
 **Workaround**: None needed.

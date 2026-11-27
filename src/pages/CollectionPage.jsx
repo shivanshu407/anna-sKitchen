@@ -90,14 +90,14 @@ const CollectionPage = () => {
                         </div>
                         <div className="flex items-center gap-3 flex-shrink-0">
                             <a
-                                href="tel:+919106780688"
+                                href="tel:+919974474748"
                                 className="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-white/70 px-5 py-2.5 rounded-full text-sm font-medium hover:border-accent/30 hover:text-accent transition-all duration-300"
                             >
                                 <FaPhone className="text-xs text-accent" />
-                                +91 91067 80688
+                                +91 99744 74748
                             </a>
                             <a
-                                href="https://wa.me/919106780688"
+                                href="https://wa.me/919974474748"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-full bg-green-500/10 border border-green-500/20 flex items-center justify-center text-green-400 hover:bg-green-500 hover:text-white hover:border-green-500 transition-all duration-300"
@@ -121,7 +121,7 @@ const CollectionPage = () => {
                             We're currently curating the best products for this category. Contact us to learn more about our {data.title.toLowerCase()} equipment.
                         </p>
                         <a
-                            href="https://wa.me/919106780688"
+                            href="https://wa.me/919974474748"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 bg-gradient-to-r from-primary to-accent text-secondary px-8 py-3.5 rounded-full font-bold hover:shadow-xl hover:shadow-accent/20 hover:-translate-y-0.5 transition-all duration-300 text-sm"
@@ -219,8 +219,8 @@ const CollectionPage = () => {
                         </div>
                         <div>
                             <p className="text-white/30 text-xs font-medium uppercase tracking-wider">Need Assistance?</p>
-                            <a href="tel:+919106780688" className="text-white font-semibold text-sm hover:text-accent transition-colors">
-                                +91 91067 80688
+                            <a href="tel:+919974474748" className="text-white font-semibold text-sm hover:text-accent transition-colors">
+                                +91 99744 74748
                             </a>
                         </div>
                     </div>
